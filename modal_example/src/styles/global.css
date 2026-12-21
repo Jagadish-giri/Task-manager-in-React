@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.overlay{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgba(150,146,146,0.2);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    backdrop-filter:blur(2px);
+}
+.modal{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    padding: 10px;
+    box-shadow: 0 0 10px black;
+    border-radius: 10px;
+    width: 30%;
+    height: 40%;
+}
+.buttoncls{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+}
